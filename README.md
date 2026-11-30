@@ -94,7 +94,7 @@ join employees e on o.employee_id = e.employee_id
 order by o.order_date;
 ```
 Пример вывода:
-![img_1.png](img_1.png)
+![ex1](images/img_1.png)
 
 ### 2. Детализация заказа
 ```sql
@@ -111,7 +111,7 @@ join products p on oi.product_id = p.product_id
 order by o.order_id, p.name;
 ```
 Пример вывода:
-![img_2.png](img_2.png)
+![ex2](images/img_2.png)
 
 ### 3. Общая сумма каждого заказа
 ```sql
@@ -127,7 +127,7 @@ group by o.order_id, o.order_date, c.full_name
 order by o.order_id;
 ```
 Пример вывода:
-![img_3.png](img_3.png)
+![ex3](images/img_3.png)
 
 ### 4. Поставки с информацией о поставщике
 ```sql
@@ -146,7 +146,7 @@ join products p on si.product_id = p.product_id
 order by s.supply_date;
 ```
 Пример вывода:
-![img_4.png](img_4.png)
+![ex4](images/img_4.png)
 
 ### 5. Товары по категориям
 ```sql
@@ -160,7 +160,7 @@ join categories c on p.category_id = c.category_id
 order by c.name, p.name;
 ```
 Пример вывода:
-![img_5.png](img_5.png)
+![ex5](images/img_5.png)
 
 ### 6. Количество заказов по сотрудникам
 ```sql
@@ -174,4 +174,4 @@ group by e.employee_id, e.full_name, e.position
 order by orders_count DESC;
 ```
 Пример вывода:
-![img_6.png](img_6.png)
+![ex6](images/img_6.png)
